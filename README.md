@@ -1,5 +1,7 @@
 # SLURM Train Skill
 
+[项目主页](https://www.muyangplus.top/projects/slurm-train-skill/)
+
 面向任意 SLURM GPU 集群的训练工作流 Skill。它把本地项目、登录节点和计算节点的职责明确分开，提供配置校验、脚本渲染、代码同步、作业提交、监控、结果回收和 CSV 指标分析。
 
 该项目不绑定特定学校、网络、GPU、分区、训练框架或模型。YOLO 配置仅作为完整示例；任意框架都可通过命令参数数组接入。
