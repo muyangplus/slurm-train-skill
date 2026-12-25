@@ -172,3 +172,4 @@ python -m unittest discover -s tests -v
 
 不要通过直接 SSH 到假定的 GPU 节点或手动指定物理 GPU 来绕过 Slurm。
 
+帮你省了时间的话，欢迎点个 Star。
